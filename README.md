@@ -2,7 +2,7 @@
 
 | **Name:** | Mohamed adhil A| **Reg. No.:** |26015627 |
 |---|---|---|---|
-| **Date:** |19/11/26 | **Batch / Section:** |26ODJ084 |
+| **Date:** |4-12-26| **Batch / Section:** |26ODJ084 |
 
 ---
 
@@ -48,6 +48,8 @@ To control the status of the given lamp by using two-way switches.
 ### Circuit diagram
 
 
+<img width="630" height="433" alt="image" src="https://github.com/user-attachments/assets/03c0862b-c330-4f96-9f74-48a31458aeae" />
+
 
 **Figure 1:** Staircase wiring – direct connection
 
@@ -57,15 +59,16 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |OFF |OFF |ON |
+| 2 |OFF |ON |OFF |
+| 3 |ON |OFF |OFF |
+| 4 |ON |ON |ON |
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
 
+<img width="590" height="437" alt="image" src="https://github.com/user-attachments/assets/c7bd93fa-541f-4ef4-b162-3c3c0dd7febd" />
 
 
 **Figure 2:** Staircase wiring – cross connection
@@ -76,10 +79,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |OFF |OFF |ON |
+| 2 |OFF |ON |OFF |
+| 3 |ON |OFF |OFF |
+| 4 |ON |ON |ON |
 
 ## SIMULATION USING PROTEUS
 
